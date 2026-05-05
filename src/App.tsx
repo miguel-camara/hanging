@@ -21,7 +21,7 @@ function App() {
     if (currenHiddenWord === word) {
       setWin(true);
     }
-  // eslint-disable-next-line react-hooks/exhaustive-deps
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [hiddenWord]);
 
   const newGame = () => {
